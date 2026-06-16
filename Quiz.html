@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startup To Drive - Quiz</title>
+    <link rel="stylesheet" href="Quiz.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Driving - Test Your Knowledge</h1>
+      <p>Test your driving skills across different levels</p>
+    </header>
+
+    <main>
+      <!-- Level Selection -->
+      <section id="quiz-section">
+        <h2 style="color: white;">Quiz Level</h2>
+        <div id="quiz-levels">
+          <button onclick="startQuiz('beginner')">Beginner</button>
+          <button onclick="startQuiz('intermediate')">Intermediate</button>
+          <button onclick="startQuiz('advanced')">Advanced</button>
+        </div>
+      </section>
+
+      <!--Quiz Container-->
+      <section id="quiz-container" style="display: none">
+        <div id="progress-container">
+          <span id="progress-text">Question 1 of 5</span>
+          <div class="progress-bar">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="questions-container"></div>
+        <div class="quiz-buttons">
+          <button id="prev-btn" onclick="prevQuestion()">Previous</button>
+          <button id="next-btn">Next</button>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section id="results-container" style="display: none"></section>
+    </main>
+
+    <section id="foot">
+      <footer>
+        <p>&copy; 2024 Driving - All rights reserved.</p>
+      </footer>
+    </section>
+
+    <script src="Quiz.js" defer></script>
+  </body>
+</html>

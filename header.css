@@ -1,0 +1,98 @@
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  color: #f8fafc;
+  padding-left: 20px;
+  background: linear-gradient(135deg, #091a52, #2563eb);
+  flex-direction: column;
+  text-align: center;
+}
+
+.logo div{
+    font-size: 100px;
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 1.1;
+}
+
+.logo img{
+    width: 180px;
+    margin: 20px 0;
+}
+
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+  background-color: #ffffff;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navigation */
+.topnav {
+  background-color: #1e293b;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.topnav .menu{
+    display: flex;
+    gap: 25px;
+}
+
+.topnav a {
+  color: #f8fafc;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: color 0.3s;
+}
+
+.topnav a:hover {
+  color: #60a5fa;
+}
+
+.topnav .hamburger{
+    display: none;
+    font-size: 24px;
+    color: #f8fafc;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .topnav .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 6px;
+    width: 200px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+
+  .topnav .menu.show {
+    display: flex;
+    max-height: 500px;
+  }
+
+  .topnav .hamburger {
+    display: block;
+  }
+}

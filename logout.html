@@ -1,0 +1,78 @@
+<!-- ✅ Fixed logout.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logout</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+    body {
+      font-family: Poppins;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    .logout-container {
+      text-align: center;
+      padding: 20px 40px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background-color: #fff;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+    .logout-container button {
+      background-color: #ffc107;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 20px;
+      font-size: 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .logout-container button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="logout-container">
+    <h2>You have been logged out successfully.</h2>
+    <p>Thank you for using Virtual Drive Master. We hope to see you again soon!</p>
+    <button onclick="location.href='index.html'">Return to Homepage</button>
+  </div>
+
+  <!-- Firebase Sign Out + Back Prevention -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyDrntJKkc1FUDjCzqjTqBgkdLRLuF7Yf14",
+    authDomain: "virtual-drive-master.firebaseapp.com",
+    projectId: "virtual-drive-master",
+    storageBucket: "virtual-drive-master.firebasestorage.app",
+    messagingSenderId: "779303465490",
+    appId: "1:779303465490:web:185ab70d770bf068a35ecb"
+  };
+    firebase.initializeApp(firebaseConfig);
+    // Sign out user on logout page load
+    firebase.auth().signOut();
+
+    // Prevent back navigation
+    history.pushState(null, null, location.href);
+    window.onpopstate = function () {
+      history.go(1);
+    };
+  </script>
+
+</body>
+</html>

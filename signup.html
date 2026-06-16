@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up | Virtual Drive Master</title>
+    <link rel="stylesheet" href="signup_styles.css" />
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  </head>
+  <body>
+    <section id="signup-page" style="margin-top: 50px;">
+      <div class="container">
+        <h2>Welcome to Virtual Drive Master</h2>
+        <p>Please enter your details to continue:</p>
+
+        <form id="check-user-form" style="padding-right: 20px;">
+          <label for="email">Email or Username:</label>
+          <input
+            type="text"
+            id="email"
+            name="email"
+            placeholder="Enter your email or username"
+            required
+          />
+          <button type="submit">Continue</button>
+        </form>
+
+        <form id="register-form" class="hidden" style="padding-right: 20px;">
+          <h3>Register New Account</h3>
+          <label for="first-name">First Name:</label>
+          <input
+            type="text"
+            id="first-name"
+            name="first-name"
+            placeholder="Enter your first name"
+            required
+          />
+
+          <label for="last-name">Last Name:</label>
+          <input
+            type="text"
+            id="last-name"
+            name="last-name"
+            placeholder="Enter your last name"
+            required
+          />
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required />
+
+          <label for="country">Country:</label>
+          <input
+            type="text"
+            id="country"
+            name="country"
+            placeholder="Enter your country"
+            required
+          />
+
+          <label for="register-email">Email:</label>
+          <input
+            type="email"
+            id="register-email"
+            name="register-email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+            required
+          />
+
+          <p>
+            Already have an account? 
+            <a id="switch-to-login" href="javascript:void(0)">Login here</a>
+          </p>          
+
+          <button type="submit">Register</button>
+        </form>
+
+        <form id="login-form" class="hidden" style="padding-right: 20px;">
+          <h3>Login</h3>
+          <label for="login-email">Email or Username:</label>
+          <input
+            type="text"
+            id="login-email"
+            name="login-email"
+            placeholder="Enter your email or username"
+            required
+          />
+
+          <label for="login-password">Password:</label>
+          <input
+            type="password"
+            id="login-password"
+            name="login-password"
+            placeholder="Enter your password"
+            required
+          />
+
+          <p>
+            <a id="forgot-password" href="javascript:void(0)">Forgot Password?</a>
+          </p>
+          
+          <p>
+            Don't have an account? 
+            <a id="switch-to-register" href="javascript:void(0)">Register here</a>
+          </p>          
+          <button type="submit">Login</button>
+        </form>
+      
+      </div>
+    </section>
+
+    <script type="module" src="signup_script.js"></script>
+        <!-- Firebase App (core SDK) -->
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-auth.js"></script>
+
+    <script>
+      // Your Firebase configuration
+      const firebaseConfig = {
+        apiKey: "AIzaSyDrntJKkc1FUDjCzqjTqBgkdLRLuF7Yf14",
+        authDomain: "virtual-drive-master.firebaseapp.com",
+        projectId: "virtual-drive-master",
+        storageBucket: "virtual-drive-master.firebasestorage.app",
+        messagingSenderId: "779303465490",
+        appId: "1:779303465490:web:185ab70d770bf068a35ecb"
+      };
+
+      // Initialize Firebase
+      const app = firebase.initializeApp(firebaseConfig);
+      const auth = firebase.auth();
+    </script>
+  </body>
+</html>

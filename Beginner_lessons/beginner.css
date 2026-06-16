@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+body {
+  margin: 0;
+  font-family: Poppins;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 20%;
+  height: 100vh;
+  background-color: #024b43;
+  color: #fff;
+  float: left;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.sidebar h2 {
+  color: #efaa42;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+}
+
+.sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sidebar ul li a:hover {
+  color: #efaa42;
+}
+
+/* Frame Container */
+.frame-container {
+  width: 80%;
+  height: 100vh;
+  float: left;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}

@@ -1,0 +1,108 @@
+{
+  "beginner": [
+    {
+      "question": "What is the speed limit in a residential area?",
+      "options": ["30 mph", "50 mph", "60 mph", "20 mph"],
+      "answer": "30 mph",
+      "image": "https://imgd.aeplcdn.com/1280x720/n/cw/ec/95837/instrument-cluster0.jpeg"
+    },
+    {
+      "question": "When should you use your turn signals?",
+      "options": [
+        "Only at intersections",
+        "Before changing lanes or turning",
+        "When driving straight",
+        "Only in heavy traffic"
+      ],
+      "answer": "Before changing lanes or turning",
+      "image": "https://tse2.mm.bing.net/th?id=OIP.gb8h5Z2Fb7YFWAbzD6RYdAHaFj&pid=Api&P=0&h=180"
+    },
+    {
+      "question": "What should you do when you see a stop sign?",
+      "options": ["Stop and check", "Speed up", "Go through", "Yield"],
+      "answer": "Stop and check",
+      "image": "https://thumbs.dreamstime.com/b/stop-traffic-sign-blue-sky-stop-signal-view-116609403.jpg"
+    },
+    {
+      "question": "What should you do if your car stalls on the road?",
+      "options": [
+        "Panic and leave the car",
+        "Turn on your hazard lights and move to the side if possible",
+        "Call a tow truck immediately",
+        "Restart the car and drive without warning other drivers"
+      ],
+      "answer": "Turn on your hazard lights and move to the side if possible",
+      "image": "https://www.zimbrickbodyshop.com/blogs/2299/wp-content/uploads/2021/12/zimbrick-body-car-break-down.jpg"
+    },
+    {
+      "question": "Which of the following is a distracted driving behavior?",
+      "options": ["Talking on the phone", "Looking at the road", "Using mirrors", "All of the above"],
+      "answer": "Talking on the phone",
+      "image": "https://alliancedefensivedrivingschool.com/wp-content/uploads/2021/07/Untitled-design-2021-07-28T105011.770.png"
+    }
+  ],
+  "intermediate": [
+    {
+      "question": "When should you use your high beams?",
+      "options": ["In heavy rain", "On dark country roads", "In the city", "When there is fog"],
+      "answer": "On dark country roads",
+      "image": "https://smartcdn.gprod.postmedia.digital/driving/wp-content/uploads/2019/01/auto-high-beams.jpg"
+    },
+    {
+      "question": "How far behind should you follow the car in front on highways?",
+      "options": ["1 second", "2 seconds", "3 seconds", "4 seconds"],
+      "answer": "3 seconds",
+      "image": "https://c.ndtvimg.com/2021-12/1pijur8o_car_625x300_31_December_21.jpg"
+    },
+    {
+      "question": "What is the minimum stopping distance at 60 mph?",
+      "options": ["100 feet", "200 feet", "300 feet", "400 feet"],
+      "answer": "300 feet",
+      "image": "https://static1.hotcarsimages.com/wordpress/wp-content/uploads/2019/10/distance-between-vehicles.jpg"
+    },
+    {
+      "question": "What is the best way to avoid a collision in heavy rain?",
+      "options": ["Speed up", "Brake hard", "Drive with caution", "Use high beams"],
+      "answer": "Drive with caution",
+      "image": "https://thumbs.dreamstime.com/b/moscow-cars-city-traffic-heavy-rain-driving-flood-189269463.jpg"
+    },
+    {
+      "question": "What should you do if your brakes fail?",
+      "options": ["Pump the brakes", "Shift to neutral", "Use the emergency brake", "All of the above"],
+      "answer": "All of the above",
+      "image": "https://tse1.mm.bing.net/th?id=OIP.ByH2I7suQ4zudPnUf9AZ_gHaE8&pid=Api&P=0&h=180"
+    }
+  ],
+  "advanced": [
+    {
+      "question": "What does a yellow diamond sign mean?",
+      "options": ["Stop", "Caution", "Go", "Yield"],
+      "answer": "Caution",
+      "image": "https://media.istockphoto.com/id/598601796/video/truth-ahead-message-sign-yellow-diamond-traffic-sign.jpg?s=640x640&k=20&c=lFiZ-s4uZFeUzrvAPZKNcef80YnfBZ2f2XaW9uynKrg="
+    },
+    {
+      "question": "What should you do if your car starts to hydroplane?",
+      "options": ["Accelerate", "Brake hard", "Steer in the opposite direction", "Slow down and steer straight"],
+      "answer": "Slow down and steer straight",
+      "image": "https://cdn.buttercms.com/Co1mrHd0SS6nsrbGbVnC"
+    },
+    {
+      "question": "How should you handle a skidding car?",
+      "options": ["Turn in the opposite direction", "Turn into the skid", "Brake hard", "Accelerate quickly"],
+      "answer": "Turn into the skid",
+      "image": "https://media.istockphoto.com/photos/icy-roads-crashed-car-skidded-into-ditch-picture-id172706063?k=6&m=172706063&s=612x612&w=0&h=uq7_TjvADrheJ1D-Y93hU5H0EJGVU0247cWTyqA09f0="
+    },
+    {
+      "question": "What is the best way to avoid driving while fatigued?",
+      "options": ["Drinking coffee", "Taking a nap", "Opening the window", "Listening to music"],
+      "answer": "Taking a nap",
+      "image": "https://www.kcrlawfirm.com/wp-content/uploads/2020/08/Drowsy_Driving_KCR.jpg"
+    },
+    {
+      "question": "What does a flashing red traffic light mean?",
+      "options": ["Yield", "Stop and proceed when safe", "Go", "Slow down"],
+      "answer": "Stop and proceed when safe",
+      "image": "https://img.freepik.com/free-photo/red-color-traffic-light_47243-738.jpg?size=626&ext=jpg"
+    }
+  ]
+}

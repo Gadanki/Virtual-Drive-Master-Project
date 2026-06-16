@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins;
+  background-color: #f8f9fa; /* Light grayish-blue background */
+  color: #333; /* Neutral dark gray */
+}
+
+a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+/* Page Layout */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #007bff;
+  color: #ffffff;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+main {
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px 0;
+  background-color: #007bff;
+  color: #ffffff;
+  margin-top: 20px;
+}
+
+/* Quiz Section */
+.quiz-section {
+  text-align: center;
+  margin: 30px 0;
+  padding: 20px;
+  background-color: #eaf6ff; /* Light blue background */
+  border: 1px solid #cce5ff;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.note-section {
+  text-align: center;
+  margin: 30px 0;
+  padding: 20px;
+  background-color: rgb(246, 246, 120);
+  border: 1px solid #f8ff2b;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.note-card h2{
+  font-size: 1.8rem;
+  color: rgb(230, 87, 59);
+}
+
+.note-card p{
+  font-size: 1 rem;
+  margin: 15px 0;
+  color: #555;
+}
+
+.quiz-card h2 {
+  font-size: 1.8rem;
+  color: #0056b3;
+}
+
+.quiz-card p {
+  font-size: 1rem;
+  margin: 15px 0;
+  color: #555;
+}
+
+.quiz-card button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.quiz-card button:hover {
+  background: #0056b3;
+}
+
+/* Lessons Section */
+.lessons-section {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.lessons-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.lessons-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.lesson {
+  width: 30%;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.lesson h3 {
+  font-size: 1.5rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.lesson p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.lesson button {
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.lesson.beginner {
+  border-left: 5px solid rgb(37, 201, 37); 
+}
+
+.lesson.intermediate {
+  border-left: 5px solid #ffc107;
+}
+
+.lesson.advanced {
+  border-left: 5px solid #dc3545;
+}
+
+/* Dashboard Navigation Section */
+.dashboard-navigation {
+  margin: 30px 0;
+}
+
+.dashboard-navigation ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+.dashboard-navigation li {
+  display: inline;
+}
+
+.dashboard-navigation a {
+  font-size: 1rem;
+  color: #007bff;
+  padding: 10px 15px;
+  border: 1px solid #007bff;
+  border-radius: 5px;
+}
+
+.dashboard-navigation a:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+/* Profile Section */
+.profile-section {
+  text-align: center;
+  margin: 30px 0;
+  padding: 20px;
+  background: #f8f9fa; /* Light gray */
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.profile-section button {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.profile-section button:hover {
+  background: #0056b3;
+}

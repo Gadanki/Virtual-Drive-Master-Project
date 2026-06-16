@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+      body {
+        font-family: Poppins;
+        padding: 0;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f9f9f9;
+      }
+      header {
+        text-align: center;
+        color: #006064;
+        background-color: #e8f5f5;
+        padding: 10px;
+        font-size: 36px;
+        font-weight: 400;
+      }
+      section {
+        background-color: #00796b;
+        color: #e8f5f5;
+        padding: 10px;
+        font-size: 18px;
+        border-radius: 10px;
+        margin: 20px;
+      }
+      .imgs{
+        border-radius: 10px;
+        text-align: center;
+      }
+      img:hover {
+        transform: scale(1.05);
+        transition: transform 0.2s ease;
+      }
+      h1 {
+        font-size: 2rem;
+        font-family: Poppins;
+      }
+      footer{
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      #simulation {
+        margin: 20px auto;
+        width: 400px;
+        height: 300px;
+        border: 2px solid black;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f5f5f5;
+      }
+
+      .car {
+        width: 200px;
+        height: 100px;
+        background-color: lightblue;
+        position: absolute;
+        top: 60px;
+      }
+
+      .lever {
+        width: 20px;
+        height: 50px;
+        background-color: maroon;
+        position: absolute;
+        transition: all 0.3s ease;
+      }
+
+      .grid {
+        width: 200px;
+        height: 200px;
+        background-color: #fff;
+        border: 1px solid black;
+        position: absolute;
+        top: 50px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+      }
+
+      .grid div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.2em;
+        font-weight: bold;
+        color: black;
+        border: 1px solid #ccc;
+      }
+
+      #gear-display {
+        margin-top: 20px;
+        font-size: 1.5em;
+      }
+
+      #clutch-status {
+        margin-top: 10px;
+        font-size: 1.2em;
+      }
+
+      #warning-message {
+        color: red;
+        margin-top: 10px;
+        font-size: 1.2em;
+      }
+    </style>
+  </head>
+  <body>
+    <header>Manual Gears</header>
+    <section>
+      <h2>The ignition key and starting the car</h2>
+      <p>
+        Before we apply any gears we must start the vehicle as every cooking
+        step starts from lighting the stove. So, the Key is normally found on
+        the right hand side of the steering column, some cars now have a push
+        button start system. You just need to firmly insert your key in the
+        holder, hold the brake pedal with your leg and then turn the key right
+        which automatically starts the key.
+      </p>
+    </section>
+    <div class="imgs">
+      <img
+        src="https://grimmermotors.co.nz/wp-content/uploads/2018/06/car-not-starting.jpg"
+        width="700"
+        height="450"
+      />
+    </div>
+    <section>
+      <h2>The Handbrake</h2>
+      <h4>WHAT IS IT FOR?</h4>
+      <p>
+        The handbrake, also known as the parking brake or emergency brake, is a
+        secondary braking system in cars. It is primarily used to keep the
+        vehicle stationary when parked, especially on slopes, and can aslo act
+        as an emergency brake if the main braking system fails.
+      </p>
+      <h4>HOW DO I USE IT?</h4>
+      <p>
+        To apply the handbrake you press or hold the button in and at the same
+        time pull the handbrake up until it's tight. Once tight, release the
+        button and the hand brake is applied. The car should be secure, but if
+        in doubt pull the handbrake up one click.<br />To release the handbrake,
+        pull it up slightly then press the button in and push the handbrake down
+        all the way. Make sure you keep the button pressed in until the hand
+        brake is fully down.
+      </p>
+      <h4>WHEN DO I USE IT?</h4>
+      <ol>
+        <li>
+          Always Engage When Parking:
+          <ul>
+            <li>Even on level ground, it adds an extra layer of safety.</li>
+          </ul>
+        </li>
+        <li>
+          Use Caution During Emergency Stops:
+          <ul>
+            <li>
+              Apply the handbrake gradually to avoid locking the rear wheels.
+            </li>
+          </ul>
+        </li>
+        <li>
+          Release Fully Before Driving:
+          <ul>
+            <li>
+              Driving with the handbrake engaged can cause wear and reduce
+              braking effectiveness.
+            </li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+    <div class="imgs">
+      <img
+        src="https://c.ndtvimg.com/2022-01/13kkfjb_car_625x300_14_January_22.jpg"
+        width="700"
+        height="450"
+      />
+    </div>
+    <section>
+      <h2>The Gear Lever</h2>
+      <h4>WHAT IS IT FOR?</h4>
+      <p>
+        Most modern cars have five or more forward gears and one reverse gear.
+        As you build up your speed you change into a higher gear.
+      </p>
+      <h4>HOW DO I USE IT?</h4>
+      <p>
+        You always have to come off the gas and fully depress the clutch before
+        you can move the gear lever and select another gear.
+      </p>
+      <h4>WHEN DO I USE IT?</h4>
+      <p>
+        You always move off from stationary in first gear. As you build up your
+        speed you change into a higher gear.
+      </p>
+      <h4>
+        Matching your gear to you speed is a good way of knowing when to change:
+      </h4>
+      <ul>
+        <li>0-10 mph use 1st gear</li>
+        <li>10-20 mph use 2nd gear</li>
+        <li>20-30 mph use 3rd gear</li>
+        <li>35-55 mph use 4th gear</li>
+        <li>55-75 mph use 5th gear</li>
+      </ul>
+      <h4>As your speed reduces you match your gear to your speed again:</h4>
+      <ul>
+        <li>Below 55 mph back into 4th gear</li>
+        <li>Below 35 mph back into 3rd gear</li>
+        <li>Below 20 mph back into 2nd gear</li>
+        <li>Below 10 mph back into 1st gear</li>
+      </ul>
+      <p>
+        These are just rough guidelines and speeds may differ from car to car.
+      </p>
+    </section>
+    <div class="imgs">
+      <img
+        src="https://m.media-amazon.com/images/I/619s8In8SZL._AC_UF1000,1000_QL80_.jpg"
+        width="500"
+        height="450"
+      />
+    </div>
+    <section>
+      <h2>The Clutch Pedal (Left pedal used by the Left foot)</h2>
+      <h4>WHAT IS IT FOR?</h4>
+      <p>
+        The clutch is for moving off, stopping, changing gear and clutch
+        control.
+      </p>
+      <h4>HOW DO I USE IT?</h4>
+      <p>
+        When you depress the clutch you disconnect the engine from the wheels.
+        With the clutch down you can select a gear (1st for example). When you
+        bring the clutch back up you connect the engine to the wheels again. we
+        call this finding the biting point.
+      </p>
+      <h4>WHEN DO I USE IT?</h4>
+      <p>
+        You will be using the clutch for selecting a gear, moving off and
+        stopping. <br />Your instructor will give you a full explanation of how
+        the clutch works and how you can find biting point.
+      </p>
+    </section>
+
+    <footer>
+      <h1>Manual Car Gear Simulation</h1>
+      <p>Press the clutch (C key) to change gears (1-5 keys).</p>
+
+      <div id="simulation">
+        <div class="grid">
+          <div>1</div>
+          <div>3</div>
+          <div>5</div>
+          <div>2</div>
+          <div>4</div>
+          <div>N</div>
+        </div>
+        <div class="lever" id="lever"></div>
+      </div>
+
+      <div id="gear-display">Gear: N</div>
+      <div id="clutch-status" style="color: red">Clutch is released.</div>
+      <div id="warning-message" class="hidden">Press the clutch</div>
+
+      <audio id="gear-sound" class="hidden">
+        <source src="gear-shift.mp3" type="audio/mpeg" />
+      </audio>
+    </footer>
+    <script>
+      const lever = document.getElementById("lever");
+      const gearDisplay = document.getElementById("gear-display");
+      const clutchStatus = document.getElementById("clutch-status");
+      const warningMessage = document.getElementById("warning-message");
+
+      let clutchPressed = false;
+      let currentGear = "N";
+
+      const leverPositions = {
+        1: { top: "80px", left: "125px" },
+        3: { top: "80px", left: "185px" },
+        5: { top: "80px", left: "255px" },
+        2: { top: "175px", left: "125px" },
+        4: { top: "175px", left: "185px" },
+        N: { top: "175px", left: "255px" },
+      };
+
+      function updateLeverPosition(gear) {
+        const position = leverPositions[gear];
+        lever.style.top = position.top;
+        lever.style.left = position.left;
+      }
+
+      document.addEventListener("keydown", (event) => {
+        const key = event.key;
+
+        if (key === "c" || key === "C") {
+          clutchPressed = true;
+          clutchStatus.textContent = "Clutch is pressed.";
+          clutchStatus.style.color = "green";
+          warningMessage.textContent = ""; // Clear warning message
+        }
+
+        if (["1", "2", "3", "4", "5", "N"].includes(key)) {
+          if (!clutchPressed) {
+            warningMessage.textContent = "Press the clutch to change gears!";
+            return;
+          }
+
+          currentGear = key;
+          gearDisplay.textContent = `Gear: ${currentGear}`;
+          warningMessage.style.color = "blue";
+          updateLeverPosition(currentGear);
+        }
+      });
+
+      document.addEventListener("keyup", (event) => {
+        if (event.key === "c" || event.key === "C") {
+          clutchPressed = false;
+          clutchStatus.textContent = "Clutch is released.";
+          clutchStatus.style.color = "red";
+        }
+      });
+
+      updateLeverPosition(currentGear);
+    </script>
+  </body>
+</html>

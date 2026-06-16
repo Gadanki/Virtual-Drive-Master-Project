@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Driving Tips</title>
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+        body {
+            font-family: Poppins;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #d0f5c2;
+            color: #145A32;
+            text-align: center;
+            padding: 1em 0;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 50px;
+        }
+        .tip-box {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+            width: 250px;
+            transition: transform 0.3s ease;
+        }
+        .tip-box:hover {
+            transform: scale(1.05);
+        }
+        .tip-box h3{
+            color: #1E8449;
+            font-size: 24px;
+        }
+        .tip-box a {
+            text-decoration: none;
+        }
+        .tip-box p {
+            color: #474242;
+            font-size: 18px;
+        }
+        .back-btn {
+            display: block;
+            width: 200px;
+            margin: 30px auto;
+            padding: 10px 0;
+            text-align: center;
+            background-color: #145A32;
+            color: #d0f5c2;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .back-btn:hover {
+            background-color: #497c4c;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Explore Driving Tips</h1>
+        <p>Learn essential driving skills to become a better and safer driver!</p>
+    </header>
+
+    <div class="container">
+        <div class="tip-box">
+            <a href="web1.html">
+                <h3>Dealing with Emergencies</h3>
+                <p>Learn how to stay calm and handle unexpected driving situations.</p>
+            </a>
+        </div>
+
+        <div class="tip-box">
+            <a href="web2.html">
+                <h3>Understanding Road Signs</h3>
+                <p>Know the meaning behind common road signs and signals.</p>
+            </a>
+        </div>
+
+        <div class="tip-box">
+            <a href="web3.html">
+                <h3>Speed Management</h3>
+                <p>Learn the importance of speed limits and driving at safe speeds.</p>
+            </a>
+        </div>
+
+        <div class="tip-box">
+            <a href="web4.html">
+                <h3>Handling Skids</h3>
+                <p>Master techniques for controlling your car on slippery surfaces.</p>
+            </a>
+        </div>
+    </div>
+
+    <a href="../dashboard.html" class="back-btn">Back to Dashboard</a>
+</body>
+</html>

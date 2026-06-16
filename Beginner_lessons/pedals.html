@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Understanding the Pedals - Virtual Drive Mastery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+      body {
+        font-family: Poppins;
+        margin: 10px;
+        padding: 0;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f9f9f9;
+      }
+      header {
+        text-align: center;
+        color: #006064;
+        background-color: #e8f5f5;
+        padding: 10px;
+        font-size: 36px;
+        font-weight: 400;
+      }
+      section {
+        background-color: #00796b;
+        color: #e8f5f5;
+        padding: 10px;
+        font-size: 18px;
+        border-radius: 10px;
+        margin: 10px;
+      }
+      h2 {
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        margin-bottom: 1rem;
+        font-size: 1rem;
+      }
+      ul,
+      ol {
+        margin-left: 2rem;
+        margin-bottom: 1rem;
+      }
+
+      ul li,
+      ol li {
+        margin-bottom: 0.5rem;
+      }
+
+      .highlight {
+        color: #ffc107;
+        font-weight: bold;
+      }
+
+      .image-section {
+        text-align: center;
+        margin: 1.5rem 0;
+      }
+
+      .image-section img {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      img:hover {
+        transform: scale(1.05);
+        transition: transform 0.2s ease;
+      }
+      canvas {
+        border: 2px solid #333;
+        display: block;
+        margin: 20px auto;
+        background-color: #f4f4f4;
+      }
+      .instructions {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>Understanding the Pedals</header>
+
+    <section>
+      <h2>The Pedals</h2>
+      <p>
+        There are three pedals in a manual car. The trick for remembering them
+        is (from right to left) <span class="highlight">'ABC'</span>:
+      </p>
+      <ul>
+        <li>
+          <span class="highlight">A = Accelerator</span>: This pedal controls
+          the speed.
+        </li>
+        <li>
+          <span class="highlight">B = Brake</span>: The brake slows you down or
+          stops the car.
+        </li>
+        <li>
+          <span class="highlight">C = Clutch</span>: You use the clutch to
+          change gears.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Using Your Pedals</h2>
+      <p>Here's how to use the pedals efficiently:</p>
+      <ul>
+        <li>
+          Use your right foot to operate the
+          <span class="highlight">accelerator</span> and
+          <span class="highlight">brake</span>.
+        </li>
+        <li>
+          Use your left foot to operate the
+          <span class="highlight">clutch</span>.
+        </li>
+        <li>
+          Keep your heel on the floor and push with the ball of your foot on the
+          pedal.
+        </li>
+      </ul>
+    </section>
+
+    <div class="image-section">
+      <img
+        src="https://learndriving.tips/wp-content/uploads/2020/07/abc.jpg"
+        alt="Car Pedals"
+      />
+    </div>
+
+    <section>
+      <h2>The Gear Stick</h2>
+      <p>
+        The gear stick controls what gear your car is in. The gear you choose
+        will change how your car transmits power from the engine to the wheels.
+      </p>
+      <ul>
+        <li>
+          <span class="highlight">1st and 2nd gear</span>: The 'power' gears.
+        </li>
+        <li>
+          <span class="highlight"
+            >3rd, 4th, and 5th (and 6th if there is one)</span
+          >: The 'speed' gears.
+        </li>
+        <li>
+          <span class="highlight">'R' (Reverse)</span>: Used for going backward.
+        </li>
+      </ul>
+      <p>
+        <span class="highlight">Important:</span> Only change gears when you
+        have the clutch pushed in.
+      </p>
+    </section>
+
+    <div class="image-section">
+      <img
+        src="https://cdn.thezebra.com/zfront/media/production/images/clutch.width-1500.format-jpeg.jpg"
+        alt="Gear Stick"
+        width="700"
+        height="400"
+      />
+    </div>
+
+    <section>
+      <h2>Tips for Smooth Driving</h2>
+      <ul>
+        <li>
+          Practice using the pedals and gear stick while the engine is off to
+          familiarize yourself with their positions.
+        </li>
+        <li>Keep your feet relaxed to avoid jerky movements.</li>
+        <li>
+          Be mindful of the sound of the engine; it helps you know when to
+          change gears.
+        </li>
+      </ul>
+    </section>
+
+    <div class="instructions">
+      <h1>Enhanced Accelerator & Brake Simulation</h1>
+      <p>
+        Click the accelerator or brake pedals to interact and observe the speed
+        change.
+      </p>
+    </div>
+    <canvas id="simulationCanvas" width="600" height="400"></canvas>
+
+    <!-- Audio for Pedals -->
+    <audio id="acceleratorSound" src="Images_2/pedal-press1.mp3"></audio>
+    <audio id="brakeSound" src="Images_2/brake-press.mp3"></audio>
+
+    <script>
+      const canvas = document.getElementById("simulationCanvas");
+      const ctx = canvas.getContext("2d");
+
+      let speed = 0;
+      let roadOffset = 0;
+
+      const acceleratorSound = document.getElementById("acceleratorSound");
+      const brakeSound = document.getElementById("brakeSound");
+
+      const bgImage = new Image();
+      bgImage.src = "Images_2/road3.png";
+
+      // Load Pedals
+      const acceleratorColor = { default: "#4CAF50", active: "#3A8E42" };
+      const brakeColor = { default: "#F44336", active: "#D32F2F" };
+      let acceleratorPressed = false;
+      let brakePressed = false;
+
+      bgImage.onload = () => {
+        drawCanvas();
+      };
+
+      function drawBackground() {
+        ctx.drawImage(bgImage, 0, roadOffset, canvas.width, canvas.height);
+        ctx.drawImage(
+          bgImage,
+          0,
+          roadOffset - canvas.height,
+          canvas.width,
+          canvas.height
+        );
+        roadOffset += speed / 5;
+        if (roadOffset >= canvas.height) roadOffset = 0;
+      }
+
+      function drawPedals() {
+        // Accelerator Pedal
+        ctx.fillStyle = acceleratorPressed
+          ? acceleratorColor.active
+          : acceleratorColor.default;
+        ctx.fillRect(400, 300, 150, 50);
+        ctx.fillStyle = "#fff";
+        ctx.font = "20px Arial";
+        ctx.fillText("Accelerator", 415, 330);
+
+        // Brake Pedal
+        ctx.fillStyle = brakePressed ? brakeColor.active : brakeColor.default;
+        ctx.fillRect(50, 300, 150, 50);
+        ctx.fillStyle = "#fff";
+        ctx.fillText("Brake", 85, 330);
+      }
+
+      function drawDashboard() {
+        ctx.fillStyle = "#000";
+        ctx.font = "24px Arial";
+        
+      }
+
+      function drawCanvas() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        drawBackground();
+        drawPedals();
+        drawDashboard();
+        requestAnimationFrame(drawCanvas);
+      }
+
+      canvas.addEventListener("mousedown", (event) => {
+        const rect = canvas.getBoundingClientRect();
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        // Accelerator Pedal
+        if (x >= 400 && x <= 550 && y >= 300 && y <= 350) {
+          speed = Math.min(speed + 10, 120); // Limit max speed to 120
+          acceleratorPressed = true;
+          brakePressed = false; // Ensure brake is not active
+          brakeSound.pause();
+          acceleratorSound.currentTime = 0; // Reset sound
+          acceleratorSound.play();
+        }
+
+        // Brake Pedal
+        if (x >= 50 && x <= 200 && y >= 300 && y <= 350) {
+          speed = Math.max(speed - 10, 0); // Limit min speed to 0
+          brakePressed = true;
+          acceleratorPressed = false; // Ensure accelerator is not active
+          acceleratorSound.pause();
+          brakeSound.currentTime = 0; // Reset sound
+          brakeSound.play();
+        }
+      });
+
+      canvas.addEventListener("mouseup", () => {
+        acceleratorPressed = false;
+        brakePressed = false;
+      });
+
+      drawCanvas();
+    </script>
+  </body>
+</html>

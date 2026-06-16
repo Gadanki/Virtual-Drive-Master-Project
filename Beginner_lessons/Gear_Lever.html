@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gear-System</title>
+  </head>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+    body {
+      font-family: Poppins;
+      margin: 10px;
+    }
+    header {
+      font-size: 30px;
+      text-align: center;
+      padding: 20px;
+      margin: 10px;
+      background-color: #e8f5f5;
+      color: #006064;
+    }
+    img {
+      border-radius: 10px;
+    }
+    .center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    img:hover {
+      transform: scale(1.05);
+      transition: transform 0.2s ease;
+      align-items: center;
+    }
+    .content {
+      background-color: #00796b;
+      color: #e8f5f5;
+      margin: 20px 10px 20px 10px;
+      padding: 10px;
+      font-size: 18px;
+      border-radius: 10px;
+    }
+    .container {
+      text-align: center;
+      
+    }
+    .container h1 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .flex-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+    .gear-option {
+      background-color: white;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      text-align: center;
+      width: 500px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .gear-option:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+    .gear-option h2 {
+      margin: 10px 0;
+      font-size: 1.5rem;
+      color: #555;
+    }
+    .choose-btn {
+      margin: 10px 0 20px;
+      padding: 10px 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s;
+    }
+    .choose-btn:hover {
+      background-color: #0056b3;
+    }
+    @media (max-width: 768px) {
+      .flex-container {
+        flex-direction: column;
+      }
+
+      .gear-option {
+        width: 90%;
+      }
+    }
+  </style>
+  <body>
+    <header>Mastering Gear Shifts</header>
+
+    <section class="content">
+      <h2>What is Gear Lever?</h2>
+      <p>
+        A gear lever, also known as a gear shift, shifter, or gear stick, is a
+        device in a vehicle used to manually change gears in the transmission
+        system. It is an essential component for controlling the car's speed,
+        power, and torque delivery, enabling the driver to adjust the gear ratio
+        based on driving conditions.
+      </p>
+    </section>
+
+    <img src="Images_2/gear.jpg" width="500" height="350" class="center" />
+
+    <section class="content">
+      <h2>Types of Gear Levers</h2>
+      <ol>
+        <li>
+          Manual Transmission:
+          <ul>
+            <li>
+              In vehicles with a manual transmission, the gear lever is
+              connected to the gearbox.
+            </li>
+            <li>
+              The driver must manually select gears by moving the lever into
+              specific positions, typically labeled as 1, 2, 3, 4, 5 (or
+              higher), R (Reverse), and sometimes N (Neutral).
+            </li>
+            <li>
+              Requires simultaneous use of the clutch pedal to disengage the
+              engine from the transmission while shifting gears.
+            </li>
+          </ul>
+        </li>
+        <li>
+          Automatic Transmission:
+          <ul>
+            <li>
+              In automatic cars, the gear lever usually has fewer positions like
+              P (Park), R (Reverse), N (Neutral), D (Drive), and sometimes L
+              (Low).
+            </li>
+            <li>
+              The vehicle's system automatically selects the appropriate gear,
+              making it easier for the driver compared to manual transmission.
+            </li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section class="content">
+      <h2>Key Functions of a Gear Lever</h2>
+      <ul>
+        <li>
+          <bold>Engaging Gears:</bold> Helps transition between different gears
+          to match the car's speed and engine RPM.
+        </li>
+        <li>
+          <bold>Control: </bold>Provides control over the vehicle's performance
+          (e.g., lower gears for climbing hills, higher gears for highway
+          driving).
+        </li>
+        <li>
+          <bold>Direction Change: </bold>Allows switching between forward and
+          reverse motion.
+        </li>
+      </ul>
+    </section>
+
+    <div class="container">
+      <h1>Choose Your Gear System</h1>
+      <div class="flex-container">
+        <div class="gear-option" id="manual-gear">
+          <img src="Images_2/manual-gear.jpg" alt="Manual Gear System" width="500" height="350"/>
+          <h2>Manual Gear System</h2>
+          <button class="choose-btn">Manual </button>
+        </div>
+        <div class="gear-option" id="automatic-gear">
+          <img src="Images_2/auto-gear.jpg" alt="Automatic Gear System" width="500" height="350"/>
+          <h2>Automatic Gear System</h2>
+          <button class="choose-btn">Automatic</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.querySelectorAll(".choose-btn").forEach((button) => {
+        button.addEventListener("click", (e) => {
+          const choice =
+            e.target.parentElement.id === "manual-gear"
+              ? "Manual Gear System"
+              : "Automatic Gear System";
+
+          alert(`You chose ${choice}! Redirecting to lessons...`);
+
+          // Simulate redirection to respective lesson pages
+          if (choice === "Manual Gear System") {
+            window.location.href = "Manual_Gear.html"; // Update with your manual lessons page URL
+          } else {
+            window.location.href = "Automatic_Gear.html"; // Update with your automatic lessons page URL
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

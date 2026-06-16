@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realistic Steering Simulation</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+      body {
+        font-family: Poppins;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 0;
+        font-size: 18px;
+      }
+      header {
+        background-color: #e8f5f5;
+        color: #00796b;
+        text-align: center;
+        font-size: 40px;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 10px;
+      }
+      canvas {
+        background: #ffffff;
+        border: 2px solid #333;
+        border-radius: 8px;
+      }
+      .info {
+        margin-top: 20px;
+        font-size: 18px;
+        font-family: Arial, sans-serif;
+        color: #333;
+        margin-bottom: 20px;
+      }
+      .content {
+        display: flex;
+        flex-direction: row;
+        background-color: #00796b;
+        color: #e0f7fa;
+        padding: 10px;
+        margin: 20px;
+        border-radius: 10px;
+      }
+      .content h2 {
+        font-size: larger;
+      }
+      .content ul {
+        font-size: 18px;
+      }
+      img {
+        border-radius: 10px;
+      }
+      img:hover {
+        transform: scale(1.05);
+        transition: transform 0.2s ease;
+      }
+    </style>
+  </head>
+  <body>
+    <header>Best Usecases of Steering Wheel</header>
+    <section class="content">
+      <section>
+        <h2>Steering Wheel Angles</h2>
+        <ul>
+          <li>
+            <dt>Rotation Angle:</dt>
+            <dd>
+              In most cars, the steering wheel can rotate up to 900 degrees,
+              with a neutral or straight position at 450 degrees.
+            </dd>
+          </li>
+          <p>
+            <span>Left Turn: </span>When turned counterclockwise, it reaches 0
+            degrees (full left turn).
+          </p>
+          <p>
+            <span>Right Turn: </span>When turned clockwise, it reaches 900
+            degrees (full right turn).
+          </p>
+          <li>
+            <dt>Turning Limitations:</dt>
+            <dd>
+              The turning angle is limited by the mechanical design to avoid
+              damaging the steering components.
+            </dd>
+          </li>
+        </ul>
+      </section>
+      <section>
+        <p>
+          <img src="Images_2/steering-wheel" width="420" height="370">
+        </p>
+      </section>
+    </section>
+
+    <section class="content">
+      <section>
+        <h2>How to hold the steering wheel?</h2>
+        <p style="text-align: center;">
+          Let us consider the steering wheel as a clock and consider their
+          positions based on the clock timings.<br />
+        </p>
+
+        <p style="text-align: center">
+          <img src="Images_2/wheel-as-clock.jpg" width="450" height="300" />
+        </p>
+        <h4>Why it's important to hold the steering wheel properly?</h4>
+        <p>
+          Researchers from Hiroshima University and the Nagoya Institute of
+          Technology found that the position of your hands on the steering wheel
+          significantly affects how easy it is for you to drive. If your hands
+          are in the wrong position, you may overestimate your ability to
+          perform a particular maneuver safely. The following are unsafe methods
+          of holding the steering wheel. <br />
+        </p>
+        <p style="text-align: center">
+          <img src="Images_2/wrong-ways.png" width="400" height="500" />
+        </p>
+        <p>
+          Now the best place to hold the steering wheel would be 10:10 (i.e "10
+          and 2") as the image below. There are many debates on the best way to
+          hold the steering wheel. Some people say that the safest position of
+          the hands is the technique known as "9 and 3".
+        </p>
+        <p style="text-align: center">
+          <img src="Images_2/right-way.png" width="450" height="300" />
+        </p>
+        <h4>How you should turn the steering wheel?</h4>
+        <p>
+          Don't remove your hands from the steering wheel while driving. Use the
+          following methods to turn the steering wheel.
+        </p>
+        <p style="text-align: center">
+          <img src="Images_2/turning-steering.png" />
+        </p>
+        <p>
+          <span style="font-weight: bold">Push and Pull: </span>This method can
+          be useful when making smaller turns. To use it, push the steering
+          wheel in the direction you want to turn with one hand, grab it with
+          the other hand and pull it further. You hands should not cross.
+          <span style="font-weight: bold">Example: </span> When turning right,
+          you'll need to push the steering wheel with your left hand and then
+          pull it with your right hand in the same direction.
+        </p>
+        <p style="text-align: center">
+          <img src="Images_2/example.png" />
+        </p>
+        <p>
+          <span style="font-weight: bold">Hand over hand: </span> This method
+          allows you to turn the steering wheel within a short span of time.
+          It's best when the driver is expecting a sharp turn. While keeping
+          your hands in the standard position, start turning the steering wheel
+          in the direction you want to turn your car until one of your hands is
+          on the opposite side. At this point, release the hand that ended up at
+          the bottom and move it to the 12'o clock position. Continuing turning
+          the wheel if necessary. After turning, loosen the grip. The steering
+          wheel will return to it's original position.<br />
+          <span style="font-weight: bold">Example: </span>When turning right,
+          position your hands at "9 and 3." As you turn the steering wheel to
+          the right, wait until your left-hand reaches the 2 to 3'o clock
+          position. After that, move the right hand, which is at the bottom now,
+          to the 12'o clock position and continue turning the wheel if necessary
+        </p>
+      </section>
+    </section>
+
+    <section class="content">
+      <section>
+        <h2>Steering Wheel Alignment</h2>
+        <ul>
+          <li>
+            <dt>Centering:</dt>
+            <dd>
+              The steering wheel should return to the neutral position when the
+              driver stops turning it. If the steering wheel is misaligned, it
+              can indicate issues with the alignment or steering mechanism.
+            </dd>
+          </li>
+          <li>
+            <dt>Wheel Alignment:</dt>
+            <dd>
+              Proper alignment ensures the vehicle drives straight and reduces
+              uneven tire wear.
+            </dd>
+          </li>
+        </ul>
+      </section>
+    </section>
+
+    <section class="content">
+      <section>
+        <h2>How to Adjust a Steering Wheel?</h2>
+        <ul>
+          <li>
+            <dt>Unlock the steering column:</dt>
+            <dd>
+              Pull the release lever down and away or down and toward you.
+            </dd>
+          </li>
+          <li>
+            <dt>Adjust the steering wheel:</dt>
+            <dd>
+              Tilt it up or down, or pull it toward you or push it away from
+              you.
+            </dd>
+          </li>
+          <li>
+            <dt>Lock the steering wheel:</dt>
+            <dd>
+              Push the same lever you used to unlock it, but in the opposite
+              direction.
+            </dd>
+          </li>
+        </ul>
+      </section>
+      <section style="margin-top: 20px; margin-right: 20px">
+        <p>
+        <iframe
+          style="border-radius: 10px"
+          width="238"
+          height="323"
+          src="https://www.youtube.com/embed/L93UzjSSNpo"
+          title="How To Adjust Your Steering Wheel #drivingschool"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </p>
+      </section>
+    </section>
+
+    <section class="content">
+        <section>
+        <h2>How to Use the Steering Wheel Simulation?</h2>
+        <p>Our interactive steering wheel simulation allows you to explore and understand how a steering wheel works and how it affects vehicle movement. Follow these simple steps to use the simulation:</p>
+        <ol>
+            <li>
+                <dt>Engage with the Steering Wheel:</dt>
+                <dd>
+                    <ul>
+                        <li>Click and drag on the steering wheel with your mouse to turn it.</li>
+                        <li>Move the wheel clockwise to simulate a right turn.</li>
+                        <li>Move it counterclockwise to simulate a left turn.</li>
+                    </ul>
+                </dd>
+            </li>
+            <li>
+                <dt>Observe the Steering Angle:</dt>
+                <dd>
+                    <ul>
+                        <li>The current steering wheel angle is displayed on the screen, showing how far you’ve turned the wheel in degrees.</li>
+                        <li>The maximum rotation range is 0° (full left) to 900° (full right), with 450° representing the straight-ahead position.</li>
+                    </ul>
+                </dd>
+            </li>
+            <li>
+                <dt>Check Vehicle Movement:</dt>
+                <dd>
+                    <ul>
+                        <li>As you turn the steering wheel, notice the simulated vehicle's movement in the display below.</li>
+                        <li>The vehicle adjusts its direction based on the angle of the steering wheel:</li>
+                        <ul>
+                            <li>0°: Full left turn.</li>
+                            <li>450°: Vehicle moves straight.</li>
+                            <li>900°: Full right turn.</li>
+                        </ul>
+                    </ul>
+                </dd>
+            </li>
+            <li>
+                <dt>Front Wheel Alignment:</dt>
+                <dd>
+                    <ul>
+                        <li>The front wheel angle is automatically calculated and displayed, showing the alignment of the vehicle's front wheels.</li>
+                    </ul>
+                </dd>
+            </li>
+            <li>
+                <dt>Track the Driving Path:</dt>
+                <dd>
+                    <ul>
+                        <li>Watch how the car follows a turning path based on your steering input. This path demonstrates how real-world vehicles respond to steering adjustments.</li>
+                    </ul>
+                </dd>
+            </li>
+            <li>
+                <dt>Experiment Freely:</dt>
+                <dd>
+                    <ul>
+                        <li>Try different steering angles to see how they affect the car's direction.</li>
+                        <li>Explore smooth turns, sharp corners, or a zigzag path to fully understand the dynamics of steering.</li>
+                    </ul>
+                </dd>
+            </li>
+        </ol>
+        </section>
+    </section>
+
+    <canvas id="steeringCanvas" width="400" height="400"></canvas>
+    <canvas id="carCanvas" width="400" height="200"></canvas>
+    <div class="info">
+      Steering Wheel Angle: <span id="steeringAngleDisplay">0</span>° | Front
+      Wheel Angle: <span id="frontWheelAngleDisplay">0</span>° | Vehicle
+      Direction: <span id="directionDisplay">Straight</span>
+    </div>
+    <script>
+      const steeringCanvas = document.getElementById("steeringCanvas");
+      const carCanvas = document.getElementById("carCanvas");
+      const ctxSteering = steeringCanvas.getContext("2d");
+      const ctxCar = carCanvas.getContext("2d");
+      const steeringAngleDisplay = document.getElementById(
+        "steeringAngleDisplay"
+      );
+      const frontWheelAngleDisplay = document.getElementById(
+        "frontWheelAngleDisplay"
+      );
+      const directionDisplay = document.getElementById("directionDisplay");
+
+      const centerX = steeringCanvas.width / 2;
+      const centerY = steeringCanvas.height / 2;
+      const radius = 100;
+
+      let currentSteeringAngle = 0; // Steering wheel angle in degrees
+      let isDragging = false;
+
+      const MAX_STEERING_ANGLE = 450; // Maximum steering wheel angle in degrees
+      const MAX_FRONT_WHEEL_ANGLE = 30; // Maximum front wheel angle in degrees
+
+      // Draw the steering wheel
+      function drawSteeringWheel() {
+        ctxSteering.clearRect(
+          0,
+          0,
+          steeringCanvas.width,
+          steeringCanvas.height
+        );
+
+        // Draw outer circle
+        ctxSteering.beginPath();
+        ctxSteering.arc(centerX, centerY, radius, 0, 2 * Math.PI);
+        ctxSteering.fillStyle = "#dedede";
+        ctxSteering.fill();
+        ctxSteering.lineWidth = 5;
+        ctxSteering.strokeStyle = "#333";
+        ctxSteering.stroke();
+
+        // Add spokes for realism
+        ctxSteering.save();
+        ctxSteering.translate(centerX, centerY);
+        ctxSteering.rotate((currentSteeringAngle * Math.PI) / 180);
+        for (let i = 0; i < 3; i++) {
+          ctxSteering.beginPath();
+          ctxSteering.moveTo(0, -radius + 10);
+          ctxSteering.lineTo(0, radius - 10);
+          ctxSteering.lineWidth = 3;
+          ctxSteering.strokeStyle = "#666";
+          ctxSteering.stroke();
+          ctxSteering.rotate((2 * Math.PI) / 3); // 120-degree spacing
+        }
+        ctxSteering.restore();
+
+        // Draw center knob
+        ctxSteering.beginPath();
+        ctxSteering.arc(centerX, centerY, 20, 0, 2 * Math.PI);
+        ctxSteering.fillStyle = "#333";
+        ctxSteering.fill();
+      }
+
+      // Map steering angle to front wheel angle
+      function calculateFrontWheelAngle() {
+        return (
+          (currentSteeringAngle / MAX_STEERING_ANGLE) * MAX_FRONT_WHEEL_ANGLE
+        );
+      }
+
+      // Draw car and its path
+      function drawCarPath() {
+        ctxCar.clearRect(0, 0, carCanvas.width, carCanvas.height);
+
+        const carX = carCanvas.width / 2;
+        const carY = carCanvas.height - 50;
+
+        // Draw car body
+        ctxCar.fillStyle = "#00796b";
+        ctxCar.fillRect(carX - 40, carY - 20, 80, 40);
+
+        // Draw wheels
+        ctxCar.fillStyle = "#000";
+        ctxCar.fillRect(carX - 50, carY - 25, 10, 10); // Rear left
+        ctxCar.fillRect(carX + 40, carY - 25, 10, 10); // Rear right
+        ctxCar.fillRect(carX - 50, carY + 15, 10, 10); // Front left
+        ctxCar.fillRect(carX + 40, carY + 15, 10, 10); // Front right
+
+        // Draw turning path
+        ctxCar.beginPath();
+        ctxCar.moveTo(carX, carY);
+        const frontWheelAngle = calculateFrontWheelAngle();
+        const curveX = carX + Math.sin((frontWheelAngle * Math.PI) / 180) * 100;
+        const curveY = carY - Math.cos((frontWheelAngle * Math.PI) / 180) * 100;
+        ctxCar.lineTo(curveX, curveY);
+        ctxCar.strokeStyle = "#d32f2f";
+        ctxCar.lineWidth = 3;
+        ctxCar.stroke();
+      }
+
+      // Update UI and vehicle behavior
+      function updateInfo() {
+        const frontWheelAngle = calculateFrontWheelAngle();
+        steeringAngleDisplay.textContent = Math.round(currentSteeringAngle);
+        frontWheelAngleDisplay.textContent = Math.round(frontWheelAngle);
+        directionDisplay.textContent =
+          frontWheelAngle > 5
+            ? "Right"
+            : frontWheelAngle < -5
+            ? "Left"
+            : "Straight";
+      }
+
+      // Event listeners for interaction
+      steeringCanvas.addEventListener("mousedown", () => {
+        isDragging = true;
+      });
+
+      steeringCanvas.addEventListener("mousemove", (event) => {
+        if (isDragging) {
+          const rect = steeringCanvas.getBoundingClientRect();
+          const mouseX = event.clientX - rect.left - centerX;
+          currentSteeringAngle = Math.max(
+            -MAX_STEERING_ANGLE,
+            Math.min(MAX_STEERING_ANGLE, (mouseX / rect.width) * 900)
+          );
+          drawSteeringWheel();
+          drawCarPath();
+          updateInfo();
+        }
+      });
+
+      steeringCanvas.addEventListener("mouseup", () => {
+        isDragging = false;
+      });
+
+      steeringCanvas.addEventListener("mouseleave", () => {
+        isDragging = false;
+      });
+
+      // Initial rendering
+      drawSteeringWheel();
+      drawCarPath();
+      updateInfo();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Virtual Drive Master</title>
+  <link rel="stylesheet" href="dashboard_styles.css">
+</head>
+<body>
+  <header>
+    <h1>Welcome to Virtual Drive Master</h1>
+    <p style="color: rgb(255, 147, 147); font-weight: bold;">NOTE: Our virtual driving lessons are best experienced on a laptop or desktop. 
+         Mobile devices are not supported for lessons.</p>
+    <p>Take our quiz to discover your driving skill level and start improving today!</p>
+  </header>
+
+  <main>
+    <!-- Quiz Section -->
+    <section class="quiz-section">
+      <div class="quiz-card">
+        <h2>Test Your Driving Skills!</h2>
+        <p>Answer a few questions to determine your skill level and unlock tailored driving lessons.</p>
+        <button onclick="location.href='quiz.html'">Start Quiz</button>
+      </div>
+    </section>
+
+    <section class="note-section">
+      <div class="note-card">
+        <h2>Thanks for your time here!</h2>
+        <p><span style="color: #f23d4f;">NOTE: </span>This project was built as part of an internship experiment, so you might notice that some of the lessons from Intermediate sections feel shorter. We had limited time, but we gave it our best shot!</p>
+        <p>Got ideas to make this even cooler? Or want to team up for new features? We'd love to hear from you! Drop us a message at 
+          <a href="mailto:gadankiyamunasree@gmail.com">gadankiyamunasree@gamil.com</a>
+        </p>
+        <p>Thanks again for visiting - Your feedback helps us drive this project forward!</p>
+      </div>
+    </section>
+
+    <!-- Recommended Lessons Section -->
+    <section class="lessons-section">
+      <h2>Recommended Lessons</h2>
+      <div class="lessons-cards">
+        <div class="lesson beginner">
+          <h3>Beginner</h3>
+          <p>Learn the basics of driving, road safety, and car controls.</p>
+          <button style="background-color: rgb(37, 201, 37);" onclick="location.href='beginner_lessons/beginner.html'">Start Lessons</button>
+        </div>
+
+        <div class="lesson intermediate">
+          <h3>Intermediate</h3>
+          <p>Sharpen your driving skills with traffic rules and challenging scenarios.</p>
+          <button style="background-color: #ffc107;" onclick="location.href='intermediate_lessons/intermediate.html'">Start Lessons</button>
+        </div>
+
+        <div class="lesson advanced">
+          <h3>Advanced</h3>
+          <p>Master complex driving techniques and handle critical road situations.</p>
+          <button style="background-color: #dc3545;" onclick="location.href='advanced_lessons/advanced.html'">Start Lessons</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Options Section -->
+    <nav class="dashboard-navigation">
+      <ul>
+        <li><a href="Driving/Tips.html">Explore Driving Tips</a></li>
+        <li><a href="Driving/rules.html">Learn Traffic Rules</a></li>
+        <li><a href="Driving/find-school.html">Find a Driving School</a></li>
+      </ul>
+    </nav>
+
+    <!-- Profile Shortcut Section -->
+    <section class="profile-section">
+      <h3>Manage Your Profile</h3>
+      <button onclick="location.href='oops.html'">Update Profile</button>
+      <button onclick="location.href='logout.html'">Log Out</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Virtual Drive Master. All rights reserved.</p>
+  </footer>
+
+  <!-- Firebase Auth Check -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script>
+    const firebaseConfig = {
+        apiKey: "AIzaSyDrntJKkc1FUDjCzqjTqBgkdLRLuF7Yf14",
+        authDomain: "virtual-drive-master.firebaseapp.com",
+        projectId: "virtual-drive-master",
+        storageBucket: "virtual-drive-master.firebasestorage.app",
+        messagingSenderId: "779303465490",
+        appId: "1:779303465490:web:185ab70d770bf068a35ecb"
+    };
+    firebase.initializeApp(firebaseConfig);
+
+    firebase.auth().onAuthStateChanged(function(user) {
+      if (!user) {
+        window.location.href = "signup.html";
+      }
+    });
+  </script>
+
+</body>
+</html>
